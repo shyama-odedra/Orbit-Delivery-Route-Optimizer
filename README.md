@@ -6,9 +6,9 @@ Orbit is an intelligent delivery route optimization platform designed to simplif
 
 It helps users assign deliveries to vehicles, optimize routes, compare delivery plans, estimate arrival times, and simulate real-world operational challenges.
 
-🌐 🚀 Live Demo — Explore Orbit
+🌐 **[🚀 Live Demo — Explore Orbit](https://orbit-delivery-route-optimizer.vercel.app/)**
 
-💻 GitHub Repository
+💻 **[GitHub Repository](https://github.com/shyama-odedra/Orbit-Delivery-Route-Optimizer)**
 
 <img width="1917" height="968" alt="Screenshot 2026-12-03 182553" src="https://github.com/user-attachments/assets/dcc947b1-7c9b-4c26-88a5-5bf888b4c7de" />
 
